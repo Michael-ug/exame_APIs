@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/CSS/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+
+        <h2>Convertidor de monedas</h2>
+        
+        <input id="cantidad" type="number" placeholder="Cantidad">
+        
+        <select id="hacia">
+            <option value="USD">USD - Dólar</option>
+            <option value="EUR">EUR - Euro</option>
+           </select>
+           
+           <button onclick="convertir()">Convertir </button>
+           
+           <p id="resultado"></p>
+           
+           
+           <canvas id="grafico" width="350" height="150"></canvas>
+           
+       </div>
+
+
+
+       
+   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="./assets/JS/index.js"></script>
+</body>
+</html>
